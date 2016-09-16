@@ -1,0 +1,1 @@
+- [Ruby on Rails polymorphic user model with devise authentication](http://blog.jeffsaracco.com/ruby-on-rails-polymorphic-user-model-with-devise-authentication)
