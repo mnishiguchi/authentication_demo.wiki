@@ -30,3 +30,17 @@ create_table :logins do |t|
 end
 
 ```
+
+```
+                   Login
+                   ---
+                   name
+                   email
+                   password
+             /               \
+
+FrontendUser                Admin   AccountExecutive    PropertyClient   ManagementClinet
+
+                                             module BackendUser (mixin)
+
+```
