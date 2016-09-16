@@ -44,3 +44,7 @@ FrontendUser                Admin   AccountExecutive    PropertyClient   Managem
                                              module BackendUser (mixin)
 
 ```
+
+#### Backend user
+- Manually registered.
+- Can get a front-end account automatically if needed.
