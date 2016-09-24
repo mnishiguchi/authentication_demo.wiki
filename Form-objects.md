@@ -1,0 +1,2 @@
+- [https://github.com/railscasts/416-form-objects](https://github.com/railscasts/416-form-objects)
+- [Railscasts PRO #416 Form Objects](https://youtu.be/SvL_aZt3zyU)
